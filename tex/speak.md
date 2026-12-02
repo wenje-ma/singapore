@@ -65,7 +65,7 @@ Now **the whole pipeline**, in **four steps**. One, choose the **starting points
 Here is the **formal question** I want to answer:
 
 $$
-\widehat{\boldsymbol{x}}\approx\argmin_{\boldsymbol{x}\in[0,1]^{p}}h_\mathrm{H}(\boldsymbol{x})
+\hat{\boldsymbol{x}}\approx\argmin_{\boldsymbol{x}\in[0,1]^{p}}h_\mathrm{H}(\boldsymbol{x})
 $$
 
 Find the point that makes the high-fidelity function **as small as possible**, using only **fifteen high-fidelity tests**. I broke this into **three smaller questions**. First, does **combining the two fidelities** help? Second, does **screening** help — using cheap tests to decide **which parameters matter**, and **dropping the rest**? And third, does the whole thing still work **in high dimensions**?
