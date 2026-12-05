@@ -1,4 +1,4 @@
-setwd("D:/wenje-ma/singapore/codes")
+setwd("D:/Documents/singapore/codes")
 library(lhs)
 ablation=function(fH,fL,b,p,n2=5,budget=15,cost=20,nrep=20,config="M1",cand=NULL){
   data.dir="data";if(!dir.exists(data.dir)) dir.create(data.dir,recursive=TRUE)

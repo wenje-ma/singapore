@@ -1,4 +1,4 @@
-setwd("D:/wenje-ma/singapore/codes")
+setwd("D:/Documents/singapore/codes")
 rm(list=ls())
 data.dir="data";if(!dir.exists(data.dir)) dir.create(data.dir,recursive=TRUE)
 source("maxpro_design.R")

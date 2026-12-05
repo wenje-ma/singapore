@@ -1,4 +1,4 @@
-setwd("D:/wenje-ma/singapore/codes")
+setwd("D:/Documents/singapore/codes")
 if(!dir.exists("data")) dir.create("data")
 if(!dir.exists("../figures")) dir.create("../figures")
 if(!file.exists("data/2-plot.RData")){

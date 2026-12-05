@@ -1,4 +1,4 @@
-setwd("D:/wenje-ma/singapore/codes")
+setwd("D:/Documents/singapore/codes")
 predict_KOH=function(fit,x){
   if(is.null(dim(x))) x=matrix(x,nrow=1)
   pL=Predict.Kriging(fit$fitL,x)

@@ -1,4 +1,4 @@
-setwd("D:/wenje-ma/singapore/codes")
+setwd("D:/Documents/singapore/codes")
 fH1=function(u){
   x=u[1]
   sin(10*pi*x)/(1+64*(x-0.25)^2)+x^2

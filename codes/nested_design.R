@@ -1,4 +1,4 @@
-setwd("D:/wenje-ma/singapore/codes")
+setwd("D:/Documents/singapore/codes")
 library(SFDesign)
 nested_design=function(n1,n2,p,seed=1){
   set.seed(seed)

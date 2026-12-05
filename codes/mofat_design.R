@@ -1,4 +1,4 @@
-setwd("D:/wenje-ma/singapore/codes")
+setwd("D:/Documents/singapore/codes")
 mofat_design=function(p,m,seed=1){
   library(MOFAT);set.seed(seed)
   Dm=mofat(p,m,method="projection")

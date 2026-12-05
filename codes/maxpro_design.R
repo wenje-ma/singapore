@@ -1,4 +1,4 @@
-setwd("D:/wenje-ma/singapore/codes")
+setwd("D:/Documents/singapore/codes")
 library(SFDesign);library(lhs)
 maxpro_design=function(n,p,seed=1){
   set.seed(seed)

@@ -1,4 +1,4 @@
-setwd("D:/wenje-ma/singapore/codes")
+setwd("D:/Documents/singapore/codes")
 library(lhs)
 project=function(fH,fL,p,xmin=rep(0,p),xmax=rep(1,p),screening=TRUE,multifidelity=TRUE,budget=15,cost=20,n2=3,m=3*p,nCandidate=5000,cand=NULL,seed=1){
   set.seed(seed)

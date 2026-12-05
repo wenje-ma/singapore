@@ -1,4 +1,4 @@
-setwd("D:/wenje-ma/singapore/codes")
+setwd("D:/Documents/singapore/codes")
 library(lhs)
 calibrate=function(fH,fL,b,p,budget,cost,n2.grid,nrep){
   nm=paste0("d",b)
